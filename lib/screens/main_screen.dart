@@ -26,7 +26,7 @@ class _MainScreenState extends State<MainScreen> {
       backgroundColor: background,
 
       appBar: AppBar(
-        title:  Text("Olivia Flower Shop", style: TextStyle(color: textColor),),
+        title:  Text("Floreria", style: TextStyle(color: textColor),),
         backgroundColor: isDarkMode ? Colors.grey.shade900 : AppColors.backgroundSecondary,
         iconTheme: IconThemeData(color: isDarkMode ? Colors.white: Colors.black),
         
