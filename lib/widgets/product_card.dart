@@ -32,11 +32,7 @@ class ProductCard extends StatelessWidget {
 
                 Text(
                   title,
-                  style: GoogleFonts.roboto(
-                    fontSize: 18,
-                    fontWeight: FontWeight.bold,
-                    color: textColor,
-                  ),
+                  
                 ),
 
                 Text(
