@@ -30,7 +30,7 @@ class _LoginState extends State<Login> {
       hintText: hint,
       prefixIcon: Icon(icon, color: AppColors.textPrimary),
       filled: true,
-      fillColor: AppColors.accent,
+      fillColor: AppColors.primary,
       border: OutlineInputBorder(
         borderRadius: BorderRadius.circular(18),
         borderSide: BorderSide.none,
@@ -83,7 +83,7 @@ class _LoginState extends State<Login> {
 
                 const SizedBox(height: 40),
 
-                /// BOTON
+                
                 SizedBox(
                   width: double.infinity,
                   height: 50,
